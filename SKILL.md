@@ -18,7 +18,7 @@ Before enhancing prompts, consult the official Stitch documentation for the late
 
 - **Stitch Effective Prompting Guide**: https://stitch.withgoogle.com/docs/learn/prompting/
 
-This guide contains up-to-date recommendations that may supersede or complement the patterns in this skill.
+This guide contains up-to-date recommendations that may supersede or complement the patterns in this skill. If the page cannot be fetched (offline, blocked), proceed with the bundled patterns in this skill — the fetch is a refresh, never a blocker.
 
 ## When to Use This Skill
 
@@ -204,3 +204,10 @@ Add a search bar to the header navigation.
 3. **Keep it structured** — Numbered sections help Stitch understand hierarchy
 4. **Include the design system** — Consistency is key for multi-page projects
 5. **One change at a time for edits** — Don't bundle unrelated changes
+
+## House adaptation — how lugas works
+
+- **Fill gaps by inference, not interrogation.** Where the pipeline table says "ask" (e.g. missing platform), infer from context and proceed; state the assumption in one line above the enhanced prompt. lugas corrects wrong assumptions faster than he answers questionnaires.
+- Colors, names, and facts lugas gave are copied **verbatim** — an enhanced prompt never "improves" his hex values or renames his sections.
+- This skill is step 1 of `google-design-workflow` Route A: the enhanced prompt feeds DESIGN.md locking and the build, so hand it over as a file/path when the task continues into a build, not only as chat text.
+- Report briefly in casual Indonesian: what was added and any assumption made.
